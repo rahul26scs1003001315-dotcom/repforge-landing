@@ -21,7 +21,7 @@ b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$",
 23:I[69877,["$2","$c"],"default"]
 24:I[97367,["$2"],"OutletBoundary"]
 f:["$","p",null,{"className":"mt-3 text-sm leading-relaxed text-slate-400","children":"Every release is signed with the same key, and the checksum below is the exact file on the server. If your download does not match, do not install it."}]
-10:["$","p",null,{"className":"mt-3 font-mono text-[11px] break-all text-slate-300","children":"eaa6a952664ff83e8616dbb6cb9a4f2dc9d0485eec0f60adbccaaeb8b44385b1"}]
+10:["$","p",null,{"className":"mt-3 font-mono text-[11px] break-all text-slate-300","children":"f97bb2e4ba79a76e164e3c09d15115669a5430416732673ae49ef68fac79916a"}]
 11:["$","p",null,{"className":"mt-3 text-xs text-slate-500","children":"macOS or Linux"}]
 12:["$","pre",null,{"className":"mt-1 overflow-x-auto rounded-lg bg-black/40 p-3 font-mono text-[11px] text-slate-300","children":"shasum -a 256 repforge.apk"}]
 13:["$","p",null,{"className":"mt-3 text-xs text-slate-500","children":"Windows"}]
